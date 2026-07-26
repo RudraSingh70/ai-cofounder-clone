@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory-50: #fafaf7;
+  --color-ivory-100: #f5f2eb;
+  --color-ivory-200: #f2efe9;
+  --color-ivory-250: #eae7df;
+  --color-ivory-300: #d9d5cc;
+  --color-ivory-400: #c9c5bc;
+  
+  --color-charcoal-100: #e5e5e0;
+  --color-charcoal-200: #cccccc;
+  --color-charcoal-250: #888888;
+  --color-charcoal-300: #717171;
+  --color-charcoal-350: #5c5c5c;
+  --color-charcoal-400: #404040;
+  --color-charcoal-450: #2b2b2b;
+  --color-charcoal-500: #222222;
+  
+  --color-copper-400: #d68f56;
+  --color-copper-500: #c47338;
+
+  --animate-scrollLeft: scrollLeft 50s linear infinite;
+  --animate-scrollRight: scrollRight 50s linear infinite;
+  --animate-scrollLeftMobile: scrollLeft 25s linear infinite;
+  --animate-scrollRightMobile: scrollRight 25s linear infinite;
+  --animate-float-1: float1 4s ease-in-out infinite;
+  --animate-float-2: float2 5s ease-in-out infinite;
+  --animate-loadingBar: loadingBar 2s linear infinite;
+}
+
+@keyframes scrollLeft {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes scrollRight {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes float1 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes float2 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-6px) rotate(2deg); }
+}
+
+@keyframes loadingBar {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+:root {
+  --background: #f2efe9;
+  --foreground: #222222;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom premium scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fafaf7;
+}
+::-webkit-scrollbar-thumb {
+  background: #d9d5cc;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c9c5bc;
+}
